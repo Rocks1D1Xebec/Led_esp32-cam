@@ -65,8 +65,7 @@ void setup() {
   // Configuramos el pin del Flash con una frecuencia de 5000Hz (para que no parpadee)
   ledcAttach(pinFlash, 5000, resolucion);
 
-  // --- NUEVA CONFIGURACIÓN PARA CREAR RED PROPIA ---
-  
+  // crea su propia red wifi
   WiFi.mode(WIFI_AP); // Cambiamos a modo "Punto de Acceso" (la placa crea su red)
   
   // Creamos la red con el nombre y contraseña definidos arriba
