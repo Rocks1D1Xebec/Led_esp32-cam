@@ -82,8 +82,6 @@ void setup() {
   Serial.print("Dirección IP para conectar desde Python: ");
   Serial.println(WiFi.softAPIP());
   
-  // ------------------------------------------------
-
   server.on("/cam.jpg", serveJpg);           // Si entras a /cam.jpg, ejecuta la función de la foto
   server.on("/control", manejarControlFlash); // Si entras a /control, ejecuta la función del brillo
   server.begin();                            // Enciende el servidor finalmente
